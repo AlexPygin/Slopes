@@ -9,7 +9,3 @@ By downloading and using this app from the Apple App Store you consent to this p
 Data Collected
 
 This app collects no data at all.
-
-iCloud
-
-Your game progress and scores are saved on your device. If you use iCloud, they are also saved to your own iCloud account, with a code that tells your devices apart, so that they stay the same on all of your devices. I have no access to any of it.
